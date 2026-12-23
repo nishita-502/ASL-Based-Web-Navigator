@@ -1,0 +1,64 @@
+body { 
+  font-family: Arial, sans-serif; 
+  width: 300px; 
+  padding: 10px;
+}
+
+h1 { 
+  font-size: 1.2em; 
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+#webcam { 
+  width: 100%; 
+  border: 1px solid #ccc; 
+  margin: 10px 0; 
+  border-radius: 5px;
+}
+
+#status { 
+  margin: 10px 0; 
+  color: #333; 
+  font-weight: bold;
+  text-align: center;
+}
+
+button { 
+  margin: 10px 0; 
+  width: 100%; 
+  padding: 8px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.signs-guide {
+  margin-top: 15px;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.signs-guide h3 {
+  font-size: 0.9em;
+  margin: 0 0 8px 0;
+  color: #666;
+}
+
+.sign-item {
+  font-size: 0.8em;
+  margin: 3px 0;
+  color: #555;
+}
+
+.letter {
+  font-weight: bold;
+  color: #2196F3;
+  margin-right: 5px;
+}

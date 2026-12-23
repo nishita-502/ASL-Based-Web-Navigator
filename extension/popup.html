@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ASL Web Navigator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>ASL Web Navigator</h1>
+  <button id="start-btn">Start ASL Navigation</button>
+  <video id="webcam" autoplay playsinline width="224" height="224"></video>
+  <div id="status"></div>
+  
+  <div class="signs-guide">
+    <h3>Available Signs:</h3>
+    <div class="sign-item">
+      <span class="letter">U</span> - Go Back
+    </div>
+    <div class="sign-item">
+      <span class="letter">O</span> - Go Forward
+    </div>
+    <div class="sign-item">
+      <span class="letter">C</span> - Reload Page
+    </div>
+    <div class="sign-item">
+      <span class="letter">L</span> - Scroll Up
+    </div>
+    <div class="sign-item">
+      <span class="letter">K</span> - Scroll Down
+    </div>
+    <div class="sign-item">
+      <span class="letter">W</span> - Go to Top
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
